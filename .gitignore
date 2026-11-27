@@ -30,3 +30,6 @@
 *.exe
 *.out
 *.app
+
+# Lab reports stay local, not in the repo
+*.docx
