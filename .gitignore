@@ -31,5 +31,4 @@
 *.out
 *.app
 
-# Lab reports stay local, not in the repo
-*.docx
+# Lab reports (.docx) are tracked: the course requires the Word report in the repo
